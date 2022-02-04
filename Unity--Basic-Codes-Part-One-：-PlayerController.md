@@ -8,7 +8,7 @@ After that, we need to figure out what function we want to achieve and how to ge
 
 In unity, we use C# language to build up our game.
 
-And in this part, we are trying to give you some ways to **let the player to control the objects in a game** (purpose) in detail.
+And in this part, we are trying to give you some ways to **let the player to control the objects in a game** (PURPOSE) in detail.
 
 ### Move
 
@@ -42,6 +42,30 @@ void Update()
     transform.Translate(Vector3.forward * Time.deltaTime * speed);
 }
 
+```
+
+In the game design, you need a **camera to chasing the object you control**(PURPOSE) under many circumstances.
+
+First add public GameObject player for the camera to assign. 
+
+And you need to select the camera attached with the FollowPlayer Scripts, then, drag the object you want to chase onto the empty player variable in the inspector for the camera.
+
+The FollowPlayer Scripts is shown as following:
+
+```ruby
+public GameObject player;
+private Vector3 offset = new Vector3(0,5,-7);
+
+
+void LateUpdate()
+{
+    transform.position = player.transform.position + offset;
+}
 
 ```
+LateUpdate is a useful way to avoid the jittering camera.
+
+And you can define the distance between the object and the camera by changing the Vector3 offset.
+
+
 
