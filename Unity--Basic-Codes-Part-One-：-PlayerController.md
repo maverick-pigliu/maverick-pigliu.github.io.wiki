@@ -50,7 +50,7 @@ First add public GameObject player for the camera to assign.
 
 And select the camera attached with the FollowPlayer Scripts, then, drag the object you want to chase onto the empty player variable in the inspector for the camera.
 
-The FollowPlayer Scripts is shown as following:
+The FollowPlayer Scripts have been shown as following:
 
 ```ruby
 public GameObject player;
