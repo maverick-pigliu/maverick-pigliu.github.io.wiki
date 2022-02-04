@@ -48,7 +48,7 @@ In the game design, you need a **camera to chasing the object you control**(PURP
 
 First add public GameObject player for the camera to assign. 
 
-And you need to select the camera attached with the FollowPlayer Scripts, then, drag the object you want to chase onto the empty player variable in the inspector for the camera.
+And select the camera attached with the FollowPlayer Scripts, then, drag the object you want to chase onto the empty player variable in the inspector for the camera.
 
 The FollowPlayer Scripts is shown as following:
 
