@@ -44,7 +44,12 @@ void Update()
 
 ```
 
-In the game design, you need a **camera to chasing the object you control**(PURPOSE) under many circumstances.
+Sometimes **the player would like to control the speed of the object by the operations they made.**(Purpose) 
+
+We could update our scripts trying to help the object react to the players operation.
+
+
+In the game design, you might need a **camera to chasing the object you control**(PURPOSE) under many circumstances.
 
 First add public GameObject player for the camera to assign. 
 
@@ -67,5 +72,5 @@ LateUpdate is a useful way to avoid the jittering camera.
 
 And you can define the distance between the object and the camera by changing the Vector3 offset.
 
-
+# You can get the full script through https://github.com/maverick-pigliu/maverick-pigliu.github.io/blob/main/unity-codes/FollowPlayer.cs
 
