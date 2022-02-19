@@ -17,7 +17,8 @@ To move a object, we need to define two factors: the direction and the speed.
 We can use the vector to describe the direction. 
 
 
-If we need the object to move forward, 
+If we need the object to **move forward**(PURPOSE), 
+
 we can use vector3:（0，0，1) to direct this object
 (noticed that in unity the z axis directs forwards & backwards)
 
@@ -31,7 +32,7 @@ or in another way：
 transform.Translate（Vector3.forward）;
 ```
 
-Base right（or left）movement on input 
+Base **right（or left）movement** on input(PURPOSE) 
 
 ```ruby
 
@@ -47,6 +48,24 @@ void Update()
 
 ```
 
+**Keep the object inbounds**(PURPOSE)
+
+```ruby
+public float xRange = 20;
+
+void Update()
+{
+    if(translate.position.x < -xRange)
+    {
+        transform.position = new Vector3(-xRange, transform.position.y, transform.position,z);
+    }
+    if(translate.position.x > -xRange)
+    {
+        transform.position = new Vector3(xRange, transform.position.y, transform.position,z);
+    }
+}
+
+```
 
 After we define the direction, the speed of the object still out of control
 we could update our codes to adjust them;
