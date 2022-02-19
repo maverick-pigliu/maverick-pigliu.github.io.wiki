@@ -31,6 +31,23 @@ or in another way：
 transform.Translate（Vector3.forward）;
 ```
 
+Base right（or left）movement on input 
+
+```ruby
+
+public float turnSpeed;
+public float horizontalInput;
+
+void Update()
+{
+    horizontalInput = Input.GetAxis("Horizontal");
+
+    transform.Translate(Vector3.right * Time.deltaTime * turnSpeed * horizontalInput);
+}
+
+```
+
+
 After we define the direction, the speed of the object still out of control
 we could update our codes to adjust them;
 
@@ -47,6 +64,9 @@ void Update()
 Sometimes **the player would like to control the speed of the object by the operations they made.**(Purpose) 
 
 We could update our scripts trying to help the object react to the players operation.
+
+
+
 
 
 In the game design, you might need a **camera to chasing the object you control**(PURPOSE) under many circumstances.
@@ -73,4 +93,5 @@ LateUpdate is a useful way to avoid the jittering camera.
 And you can define the distance between the object and the camera by changing the Vector3 offset.
 
 # You can get the full script through https://github.com/maverick-pigliu/maverick-pigliu.github.io/blob/main/unity-codes/FollowPlayer.cs
+
 
