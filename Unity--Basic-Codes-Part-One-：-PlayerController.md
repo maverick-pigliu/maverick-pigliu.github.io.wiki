@@ -65,7 +65,17 @@ Sometimes **the player would like to control the speed of the object by the oper
 
 We could update our scripts trying to help the object react to the players operation.
 
+```ruby
+public float speed = 20;
+public float forwardInput;
 
+void Update()
+{
+    forwardInput = Input.GetAxis("Vertical")    
+    transform.Translate(Vector3.forward * Time.deltaTime * speed * forwardInput);
+}
+
+```
 
 
 
